@@ -437,3 +437,15 @@ Mzmp（零错配伙伴数）高，说明该材料在收集品中有许多符合�
 | 单位 | 湖北省农业科学院果树茶叶研究所 |
 
 如有问题或建议，请通过上述渠道联系我们。
+
+## 论文分析代码（PlantsCode/）
+
+`PlantsCode/` 目录归档了论文《MMM: A Deterministic Mendelian Mismatch Matrix
+Framework for Germplasm Collection Quality Assessment, Demonstrated in Apple and
+Sweet Cherry》（plants-4727127，MDPI Plants）的完整分析流程与数据，系应审稿人
+2 要求公开：包含全部第一轮、第二轮审稿意见响应分析脚本（附固定随机种子）、
+SSR 基因型输入（苹果、甜樱桃、日本梨）以及回复信中引用的全部分析输出。目录
+结构与复现方法见 `PlantsCode/README.md`。
+
+编码说明：`PlantsCode/data/genotypes/cherry_13SSR_383_genotypes.csv` 为
+GB18030 编码（源自原始存档），其余 CSV 文件均为 UTF-8。

@@ -437,3 +437,15 @@ If you use this system in your research, please cite:
 | Institution | Institute of Fruit and Tea, Hubei Academy of Agricultural Sciences|
 
 For questions or suggestions, please contact us through the channels above.
+## Paper Analysis Code (PlantsCode/)
+
+The `PlantsCode/` directory archives the complete analysis pipeline and data behind
+the manuscript *MMM: A Deterministic Mendelian Mismatch Matrix Framework for
+Germplasm Collection Quality Assessment, Demonstrated in Apple and Sweet Cherry*
+(plants-4727127, MDPI Plants), deposited in response to Reviewer 2: all round-1 and
+round-2 reviewer-response analysis scripts with their fixed random seeds, the SSR
+genotype inputs (apple, sweet cherry, Japanese pear), and every analysis output cited
+in the response letters. See `PlantsCode/README.md` for the layout and how to re-run.
+
+Encoding note: `PlantsCode/data/genotypes/cherry_13SSR_383_genotypes.csv` is
+GB18030-encoded (inherited from the source archive); all other CSV files are UTF-8.
