@@ -1,0 +1,31 @@
+{
+  "seed": 20267209,
+  "base_seed_note": "round-1 simulation used SEED+3000 = 20264209",
+  "pairs_per_relationship_per_scenario": 5000,
+  "relationships": [
+    "parent_offspring",
+    "full_sib",
+    "half_sib",
+    "unrelated"
+  ],
+  "loci": 13,
+  "panel": "species-pure sweet cherry (380 accessions, 13 SSR)",
+  "error_rates_per_allele": [
+    0.0,
+    0.005,
+    0.01
+  ],
+  "missing_rates_per_diploid_genotype": [
+    0.0,
+    0.03,
+    0.1
+  ],
+  "polymorphism_regime": "observed species-pure cherry allele-frequency vectors (HWE gamete sampling, as in round 1)",
+  "mean_PIC": 0.5826563012209947,
+  "mean_expected_heterozygosity": 0.6348697918508996,
+  "round1_comparison": {
+    "apple_panel_mean_PIC": 0.818178,
+    "cherry_panel_mean_PIC": 0.5826563012209947
+  },
+  "interpretation": "Mmn<=1 is a parent-offspring screening rule; full-sib/half-sib rates are Mendelian compatibility rates, not parentage errors."
+}

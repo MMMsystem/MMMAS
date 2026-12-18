@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "checks": {
+    "R1-2": "PASS: documented pair counts and unique Cox Orange offspring",
+    "R1-3": {
+      "status": "PASS",
+      "archived_parent_offspring_pairs_directly_tested": 0,
+      "note": "Empirical 3%-missing unrelated FPR is nonzero; clean PO pairs are all Mmn = 0. Per-pair npz truth files were not available in this copy."
+    },
+    "R1-5": "PASS: 200 marker replicates per level; missing-pair and QC-exclusion counts distinguished",
+    "R1-6": "PASS (summary-level): 9/200 one-allele-position Mmmd false positives; 200/200 exact-identity agreement",
+    "R1-7": "PASS: corrected DPS rebuilt from raw genotypes; N clustered (complete-DPS) matches the archived summary"
+  },
+  "skipped": {
+    "R1-4": "per-replicate accession-subsampling detail file not included in this copy"
+  }
+}

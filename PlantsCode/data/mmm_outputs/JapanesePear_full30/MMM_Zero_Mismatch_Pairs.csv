@@ -1,0 +1,62 @@
+﻿SampleID_1,SampleID_2,Mmmd
+Akemizu,Hosui,0
+Akemizu,Shinsui,0
+Kisui,Hosui,0
+Kisui,Shinsui,0
+Shusui,Hiratsuka 17 gou,1
+Shusui,Kosui,0
+Shusui,Nijisseiki,0
+Shusui,Momoeduki,0
+Shusui,Hakko,0
+Shusui,Kogiku,0
+Hiratsuka 17 gou,Kosui,0
+Hiratsuka 17 gou,Nijisseiki,0
+Hiratsuka 17 gou,Momoeduki,0
+Hiratsuka 17 gou,Hakko,0
+Hiratsuka 17 gou,Kogiku,0
+Hosui,Kosui,0
+Hosui,Kumoi,0
+Hosui,Echigonishiki,0
+Hosui,Niitaka,0
+Hosui,Akitaka,0
+Hosui,Momoeduki,0
+Hosui,Hakko,0
+Hosui,Kogiku,0
+Kosui,Shinsui,0
+Kosui,Nijisseiki,0
+Kosui,Momoeduki,0
+Kosui,Hakko,0
+Kosui,Kogiku,1
+Kosui,Sanko,0
+Kosui,Tama,0
+Kumoi,Chojuro,0
+Kumoi,Yoshikaori,0
+Kumoi,Ishiiwase,0
+Shinsui,Kogiku,0
+Tanzawa,Waseaka,1
+Tanzawa,Yachiyo,0
+Nijisseiki,Shinko,0
+Nijisseiki,Yoshikaori,0
+Nijisseiki,Momoeduki,0
+Nijisseiki,Hakko,0
+Nijisseiki,Kogiku,0
+Chojuro,Atago,0
+Chojuro,Echigonishiki,0
+Chojuro,Niitaka,0
+Chojuro,Yoshikaori,0
+Chojuro,Doitsu,0
+Chojuro,Akitaka,0
+Waseaka,Yachiyo,0
+Atago,Amanogawa,0
+Echigonishiki,Amanogawa,0
+Niitaka,Amanogawa,0
+Niitaka,Akitaka,1
+Shinko,Amanogawa,0
+Amanogawa,Imamuraaki,0
+Amanogawa,Akitaka,0
+Momoeduki,Hakko,1
+Momoeduki,Kogiku,0
+Hakko,Kogiku,0
+Kogiku,Sanko,0
+Kogiku,Tama,0
+Sanko,Tama,1

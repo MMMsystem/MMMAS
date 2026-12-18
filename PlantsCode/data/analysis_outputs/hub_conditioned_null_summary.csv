@@ -1,0 +1,7 @@
+species,hub,R,observed_Mzmp,observed_Mmn_le_1_partners,null_mean,null_sd,null_median,null_p95,null_p975,null_max,p_conditional,observed_over_null_mean
+cherry,Lübecker Bunte,1000,49,123,24.624,4.283529385915311,25.0,32.0,33.0,41,0.0,2.0
+cherry,Bopparder Krächer,1000,46,143,30.787,4.854650450856374,31.0,39.0,40.0,46,0.001,1.5
+cherry,Pa_223,1000,47,120,20.448,3.95970908022294,20.0,27.0,29.0,35,0.0,2.3
+apple,Cox Orange,1000,57,64,0.029,0.16780643611018023,0.0,0.0,1.0,1,0.0,1965.5
+apple,Golden Delicious,1000,43,62,0.136,0.3626348025217656,0.0,1.0,1.0,2,0.0,316.2
+apple,Kaiser Alexander,1000,25,30,0.0,0.0,0.0,0.0,0.0,0,0.0,

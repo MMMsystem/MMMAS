@@ -1,0 +1,33 @@
+{
+  "seed_dropout_check": 20267409,
+  "allele_frequencies": "species-pure subsets",
+  "formulas": {
+    "PID_locus": "sum p_i^4 + 4*sum_{i<j} p_i^2 p_j^2 (HWE genotype identity)",
+    "PIDsib_locus": "exact enumeration: sum_{g1,g2} P(g1)P(g2) sum_X P(X|g1,g2)^2",
+    "panel": "product over loci"
+  },
+  "panels": {
+    "apple": {
+      "n_loci": 15,
+      "PID": 6.467661698066569e-21,
+      "PIDsib": 1.2477282787309113e-07,
+      "n_pairs": 1200,
+      "n_mmn1": 1582,
+      "n_mmn_le1": 2782,
+      "total": 588070,
+      "R": 200,
+      "retained_under_Mmn_le1": 200
+    },
+    "cherry": {
+      "n_loci": 13,
+      "PID": 4.9706427025688056e-11,
+      "PIDsib": 5.790379973574887e-05,
+      "n_pairs": 2283,
+      "n_mmn1": 7427,
+      "n_mmn_le1": 9710,
+      "total": 73153,
+      "R": 200,
+      "retained_under_Mmn_le1": 200
+    }
+  }
+}

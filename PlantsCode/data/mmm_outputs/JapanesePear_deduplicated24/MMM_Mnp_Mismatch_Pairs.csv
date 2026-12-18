@@ -1,0 +1,111 @@
+﻿SampleID_1,SampleID_2,Mmn
+Akemizu,Kisui,2
+Akemizu,Hosui,0
+Akemizu,Kumoi,1
+Akemizu,Shinsui,0
+Akemizu,Tanzawa,2
+Akemizu,Chojuro,2
+Akemizu,Yoshikaori,2
+Akemizu,Akitaka,2
+Kisui,Hiratsuka 17 gou,1
+Kisui,Hosui,0
+Kisui,Kumoi,2
+Kisui,Shinsui,0
+Kisui,Tanzawa,2
+Kisui,Nijisseiki,1
+Kisui,Yoshikaori,2
+Kisui,Doitsu,2
+Kisui,Hakko,2
+Kisui,Kogiku,1
+Kisui,Sanko,1
+Hiratsuka 17 gou,Hosui,1
+Hiratsuka 17 gou,Kumoi,1
+Hiratsuka 17 gou,Shinsui,2
+Hiratsuka 17 gou,Tanzawa,2
+Hiratsuka 17 gou,Nijisseiki,0
+Hiratsuka 17 gou,Chojuro,1
+Hiratsuka 17 gou,Echigonishiki,2
+Hiratsuka 17 gou,Yoshikaori,1
+Hiratsuka 17 gou,Ishiiwase,1
+Hiratsuka 17 gou,Hakko,0
+Hiratsuka 17 gou,Kogiku,0
+Hiratsuka 17 gou,Sanko,1
+Hosui,Kumoi,0
+Hosui,Shinsui,1
+Hosui,Nijisseiki,1
+Hosui,Chojuro,2
+Hosui,Atago,2
+Hosui,Echigonishiki,0
+Hosui,Yoshikaori,1
+Hosui,Ishiiwase,2
+Hosui,Akitaka,0
+Hosui,Hakko,0
+Hosui,Kogiku,0
+Hosui,Sanko,2
+Kumoi,Shinsui,2
+Kumoi,Tanzawa,2
+Kumoi,Chojuro,0
+Kumoi,Echigonishiki,2
+Kumoi,Yoshikaori,0
+Kumoi,Ishiiwase,0
+Kumoi,Akitaka,2
+Shinsui,Nijisseiki,1
+Shinsui,Yoshikaori,2
+Shinsui,Doitsu,1
+Shinsui,Hakko,1
+Shinsui,Kogiku,0
+Shinsui,Sanko,1
+Tanzawa,Ishiiwase,1
+Tanzawa,Doitsu,2
+Tanzawa,Yachiyo,0
+Tanzawa,Kogiku,2
+Nijisseiki,Chojuro,2
+Nijisseiki,Shinko,0
+Nijisseiki,Yoshikaori,0
+Nijisseiki,Doitsu,2
+Nijisseiki,Akitaka,2
+Nijisseiki,Hakko,0
+Nijisseiki,Kogiku,0
+Nijisseiki,Sanko,1
+Chojuro,Atago,0
+Chojuro,Echigonishiki,0
+Chojuro,Yoshikaori,0
+Chojuro,Ishiiwase,1
+Chojuro,Doitsu,0
+Chojuro,Akitaka,0
+Chojuro,Hakko,2
+Chojuro,Kogiku,2
+Chojuro,Sanko,2
+Atago,Shinko,2
+Atago,Amanogawa,0
+Atago,Ishiiwase,1
+Atago,Doitsu,1
+Atago,Akitaka,2
+Echigonishiki,Shinko,2
+Echigonishiki,Amanogawa,0
+Echigonishiki,Imamuraaki,1
+Echigonishiki,Ishiiwase,1
+Echigonishiki,Doitsu,2
+Echigonishiki,Akitaka,1
+Echigonishiki,Kogiku,2
+Shinko,Amanogawa,0
+Shinko,Ishiiwase,2
+Shinko,Akitaka,1
+Shinko,Hakko,2
+Yoshikaori,Ishiiwase,2
+Yoshikaori,Doitsu,2
+Yoshikaori,Akitaka,1
+Yoshikaori,Kogiku,2
+Yoshikaori,Sanko,2
+Amanogawa,Imamuraaki,0
+Amanogawa,Ishiiwase,2
+Amanogawa,Yachiyo,1
+Amanogawa,Akitaka,0
+Imamuraaki,Akitaka,2
+Ishiiwase,Yachiyo,1
+Ishiiwase,Akitaka,2
+Doitsu,Akitaka,2
+Akitaka,Kogiku,2
+Akitaka,Sanko,2
+Hakko,Kogiku,0
+Kogiku,Sanko,0

@@ -1,0 +1,86 @@
+{
+  "species": "cherry",
+  "N": 383,
+  "n_loci": 13,
+  "loci": [
+    "BPPCT037_FAM",
+    "CPPCT022_FAM",
+    "EMPA002_At532",
+    "EMPaS06_At532",
+    "EMPA003_At550",
+    "EMPaS14_At556",
+    "CPPCT006_FAM",
+    "EMPaS01_At532",
+    "EMPaS02_At565",
+    "EMPaS12_FAM",
+    "EMPA017_FAM",
+    "EMPA026_At532",
+    "EMPaS10_At565"
+  ],
+  "n_permutations": 300,
+  "seed": 20261210,
+  "minimum_shared_loci": 11,
+  "total_pairs": 73153,
+  "eligible_observed_pairs": 73153,
+  "observed_Mmn_eq_0": 2283,
+  "observed_Mmn_le_1": 9710,
+  "observed_hub_Mzmp": {
+    "Lübecker Bunte": 49,
+    "Bopparder Krächer": 46,
+    "Pa_223": 47
+  },
+  "rule": "Within each locus, permute complete diploid genotypes among accessions. Mmn is evaluated only at shared called loci; eligible pairs have shared called loci >= ceil(0.8*L). Self pairs are excluded.",
+  "scope": "The permutation preserves locus-specific allele/genotype frequencies but breaks among-locus and among-accession associations. It does not model linkage, pedigree structure, clones, or collection structure. Exceedance is evidence against this specific chance baseline only.",
+  "Mmn_eq_0": {
+    "observed": 2283,
+    "expected_mean": 943.5633333333334,
+    "sd": 65.27225710345978,
+    "P2.5": 821.0,
+    "P95": 1052.05,
+    "P97.5": 1066.5749999999998,
+    "max": 1138,
+    "empirical_p_upper": 0.0033222591362126247
+  },
+  "Mmn_le_1": {
+    "observed": 9710,
+    "expected_mean": 6251.636666666666,
+    "sd": 207.51660607014512,
+    "P2.5": 5836.325,
+    "P95": 6581.3,
+    "P97.5": 6660.05,
+    "max": 6888,
+    "empirical_p_upper": 0.0033222591362126247
+  },
+  "hubs": {
+    "Lübecker Bunte": {
+      "observed": 49,
+      "expected_mean": 4.34,
+      "sd": 5.203973269785514,
+      "P2.5": 0.0,
+      "P95": 16.0,
+      "P97.5": 17.0,
+      "max": 40,
+      "empirical_p_upper": 0.0033222591362126247
+    },
+    "Bopparder Krächer": {
+      "observed": 46,
+      "expected_mean": 4.89,
+      "sd": 5.637123130696672,
+      "P2.5": 0.0,
+      "P95": 19.0,
+      "P97.5": 21.0,
+      "max": 25,
+      "empirical_p_upper": 0.0033222591362126247
+    },
+    "Pa_223": {
+      "observed": 47,
+      "expected_mean": 4.656666666666666,
+      "sd": 5.443426481708137,
+      "P2.5": 0.0,
+      "P95": 16.05000000000001,
+      "P97.5": 20.0,
+      "max": 30,
+      "empirical_p_upper": 0.0033222591362126247
+    }
+  }
+}

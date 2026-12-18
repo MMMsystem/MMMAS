@@ -1,0 +1,41 @@
+﻿AccessionA,AccessionB,Relationship,Sawamura2008_conclusion,MMM_Mmn,Mmmd,Verdict
+Akemizu,Hosui,TRUE_PO,Hosui confirmed as a parent of Akemizu (Meigetsu excluded from the original record Meigetsu x Hosui),0,0,concordant (compatible)
+Akemizu,Shinsui,TRUE_PO,Shinsui confirmed as a parent of Akemizu,0,0,concordant (compatible)
+Akemizu,Hiratsuka 17 gou,FALSE_PARENT,Recorded parent Hiratsuka 17 gou excluded (not a true parent),3,0,concordant (excluded)
+Akemizu,Meigetsu,FALSE_PARENT,Meigetsu shares no allele with Akemizu at 3 SSR loci; excluded,4,0,concordant (excluded)
+Kisui,Hosui,TRUE_PO,Kisui confirmed as Hosui x Shinsui,0,0,concordant (compatible)
+Kisui,Shinsui,TRUE_PO,Kisui confirmed as Hosui x Shinsui,0,0,concordant (compatible)
+Kisui,Meigetsu,FALSE_PARENT,Recorded parent Meigetsu shares no allele with Kisui at NH014a/NH029a/NH207a; excluded,7,0,concordant (excluded)
+Shusui,Kosui,TRUE_PO,Shusui confirmed as Kumoi x Kosui (Kosui is a true parent),0,0,concordant (compatible)
+Shusui,Kumoi,TRUE_PO,Kumoi confirmed as a parent of Shusui,1,0,concordant (compatible)
+Shusui,Hosui,FALSE_PARENT,Recorded parent Hosui excluded (inconsistent at S and 3 SSR loci),1,0,concordant (excluded)
+Shusui,Hiratsuka 17 gou,SYNONYM,Identical S genotype and 18 SSRs; synonymous names,0,1,concordant
+Kogiku,Kosui,BUD_SPORT,Kogiku is a bud sport of Kosui; identical at 18 SSRs,0,1,concordant
+Tanzawa,Waseaka,SYNONYM,Identical S genotype and 18 SSRs; synonymous names,0,1,concordant
+Akitaka,Niitaka,BUD_SPORT,Akitaka is a bud sport of Niitaka; identical at 18 SSRs,0,1,concordant
+Momoeduki,Hakko,SYNONYM,Identical S genotype and 18 SSRs to Hakko (not a bud sport of Niitaka),0,1,concordant
+Sanko,Tama,SYNONYM,Identical S genotype and 18 SSRs to Tama (not a bud sport of Kosui),0,1,concordant
+Niitaka,Amanogawa,TRUE_PO,Niitaka confirmed as Amanogawa x Chojuro (Amanogawa is the recorded and confirmed maternal parent),0,0,concordant (compatible)
+Niitaka,Chojuro,TRUE_PO,Chojuro newly confirmed as a parent of Niitaka (recorded parent Imamuraaki excluded),0,0,concordant (compatible)
+Niitaka,Imamuraaki,FALSE_PARENT,Recorded parent Imamuraaki shares no allele with Niitaka at 7 SSR loci; excluded,2,0,concordant (excluded)
+Atago,Chojuro,TRUE_PO,Atago confirmed as Chojuro x Amanogawa (both original records Nijisseiki x Imamuraaki wrong),0,0,concordant (compatible)
+Atago,Amanogawa,TRUE_PO,Amanogawa confirmed as a parent of Atago,0,0,concordant (compatible)
+Atago,Nijisseiki,FALSE_PARENT,Recorded parent Nijisseiki inconsistent at S plus 12 SSR loci; excluded,3,0,concordant (excluded)
+Atago,Imamuraaki,FALSE_PARENT,Imamuraaki inconsistent with Atago at S plus 7 SSR loci; excluded,3,0,concordant (excluded)
+Echigonishiki,Chojuro,TRUE_PO,Echigonishiki confirmed as Chojuro x Amanogawa (recorded parent Nijisseiki excluded),0,0,concordant (compatible)
+Echigonishiki,Amanogawa,TRUE_PO,Amanogawa is the recorded and confirmed parent,0,0,concordant (compatible)
+Echigonishiki,Nijisseiki,FALSE_PARENT,Recorded parent Nijisseiki inconsistent at 3 SSR loci; excluded,3,0,concordant (excluded)
+Shinko,Nijisseiki,TRUE_PO,Shinko is an open-pollinated seedling of Nijisseiki; maternal parent confirmed,0,0,concordant (compatible)
+Shinko,Amanogawa,TRUE_PO,Amanogawa confirmed as the paternal parent,0,0,concordant (compatible)
+Yoshikaori,Nijisseiki,TRUE_PO,Yoshikaori confirmed as Nijisseiki x Chojuro,0,0,concordant (compatible)
+Yoshikaori,Chojuro,TRUE_PO,Chojuro confirmed as a parent of Yoshikaori,0,0,concordant (compatible)
+Yachiyo,Waseaka,TRUE_PO,Waseaka confirmed as a parent of Yachiyo (recorded parent Chojuro excluded),0,0,concordant (compatible)
+Yachiyo,Chojuro,FALSE_PARENT,Recorded parent Chojuro inconsistent at 4 SSR loci; excluded,4,0,concordant (excluded)
+Tanzawa,Chojuro,FALSE_PARENT,Recorded parent Chojuro inconsistent at 6 SSR loci (Tanzawa is Waseaka),3,0,concordant (excluded)
+Tanzawa,Nijisseiki,FALSE_PARENT,Recorded parent Nijisseiki inconsistent at 9 SSR loci; excluded,3,0,concordant (excluded)
+Seiryu,Nijisseiki,FALSE_PARENT,Recorded parent Nijisseiki inconsistent with Seiryu; excluded,4,0,concordant (excluded)
+Seiryu,Chojuro,FALSE_PARENT,Recorded parent Chojuro inconsistent with Seiryu (S alleles mutually exclusive); excluded,4,0,concordant (excluded)
+Ishiiwase,Doitsu,FALSE_PARENT,Putative parent Doitsu inconsistent at 5 SSR loci; excluded,3,0,concordant (excluded)
+Ishiiwase,Nijisseiki,FALSE_PARENT,Putative parent Nijisseiki inconsistent at 5 SSR loci; excluded,6,0,concordant (excluded)
+Hakko,Kosui,TRUE_PO,Hakko confirmed as Yakumo x Kosui (Kosui is a confirmed parent),0,0,concordant (compatible)
+Kumoi,Ishiiwase,TRUE_PO,Kumoi confirmed as Ishiiwase x Yakumo (Ishiiwase is the recorded and confirmed parent),0,0,concordant (compatible)

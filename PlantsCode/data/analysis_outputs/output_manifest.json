@@ -1,0 +1,147 @@
+[
+  {
+    "file": "data\\analysis_outputs\\apple_hub_cluster_sensitivity_summary.csv",
+    "bytes": 946,
+    "sha256": "fd80d18c995bf995d3b46727003cf19ead95c55452fcc3a8db6508a6584104e6"
+  },
+  {
+    "file": "data\\analysis_outputs\\cervus_exclusion_probabilities.csv",
+    "bytes": 690,
+    "sha256": "02e3bc189c62964d255cd9ccbda69dcd7caa927afb167b5eba6f31e020340a8c"
+  },
+  {
+    "file": "data\\analysis_outputs\\cervus_per_locus_verification.json",
+    "bytes": 583,
+    "sha256": "161ed87310fc129fa799fd364edcf8654a36f5b6454cbf9b78493d829ea344c4"
+  },
+  {
+    "file": "data\\analysis_outputs\\cherry_84_pairs.json",
+    "bytes": 10029,
+    "sha256": "a61203d8eddc06aad61e5c956bb4919df663994c2d6a59a0b7b0bf4a03d53386"
+  },
+  {
+    "file": "data\\analysis_outputs\\confirmed_pairs_per_locus_mismatches.csv",
+    "bytes": 119,
+    "sha256": "8d2f61bfb38a9b3302c9587e855a144f5f26ece1edac3b43db879c788780c1b6"
+  },
+  {
+    "file": "data\\analysis_outputs\\controlled_perturbation_summary.csv",
+    "bytes": 244,
+    "sha256": "371aece53f93a1e207a4a14d7dede8cebd682b7be2d82599e367d2cbce243293"
+  },
+  {
+    "file": "data\\analysis_outputs\\cox_orange_evidence_summary.csv",
+    "bytes": 169,
+    "sha256": "259c61071bfc0e6ce1a5ccfa64ad80c85d0ec698320e9205c0ab05e8a09caaf8"
+  },
+  {
+    "file": "data\\analysis_outputs\\cox_orange_zero_partner_pedigree.csv",
+    "bytes": 2383,
+    "sha256": "c1ea5b051c5b0d796752e840b7f7c9052e670cb7ae9f22aee25fec1643175cf2"
+  },
+  {
+    "file": "data\\analysis_outputs\\index_covariate_correlations.csv",
+    "bytes": 4058,
+    "sha256": "c039b8050baed19379699914e7c0df3010df15b9d7f330e9cd54657372f55aca"
+  },
+  {
+    "file": "data\\analysis_outputs\\JapanesePear_dedup24_mzmp_vs_breeding_usage.csv",
+    "bytes": 211,
+    "sha256": "64a64d905f262a236c2e5057becfbcc1e20b7443e9aca16ed62b914878a97a4d"
+  },
+  {
+    "file": "data\\analysis_outputs\\JapanesePear_mzmp_vs_breeding_usage.csv",
+    "bytes": 285,
+    "sha256": "1dc3fcde6e3f80d816e5b5376dbb381c7595aacb375a645bb2dcb785a987da8b"
+  },
+  {
+    "file": "data\\analysis_outputs\\marker_subsampling_summary.csv",
+    "bytes": 5474,
+    "sha256": "ec736e732d3e83af27c4677910f447c5c1040344ae6b426db1c7d67d2f756932"
+  },
+  {
+    "file": "data\\analysis_outputs\\MDPI_Supplementary_Tables_S1_S11.xlsx",
+    "bytes": 579134,
+    "sha256": "6627491562f4087f37accd711abb425ea65069591c1a830e4f345776aee7c2a3"
+  },
+  {
+    "file": "data\\analysis_outputs\\mgi_bootstrap_summary.csv",
+    "bytes": 522,
+    "sha256": "93a65357568444e1ce6a930bdaa37944352ebf7fbb701195d2247dd3762d4d73"
+  },
+  {
+    "file": "data\\analysis_outputs\\missing_data_summary.json",
+    "bytes": 2661,
+    "sha256": "d5d1eb3e16837f875795ddf5c7ced009b2fb196d9ae3ac8653428b85b6c09aa7"
+  },
+  {
+    "file": "data\\analysis_outputs\\null_model_for_response.csv",
+    "bytes": 1134,
+    "sha256": "59680775a6f16e3bd05172f287276c9f178bfda13690ba3f14a85d5c74c4e8dd"
+  },
+  {
+    "file": "data\\analysis_outputs\\null_permutations_apple.csv",
+    "bytes": 2365,
+    "sha256": "228b99661f15d5d94e20f9bf39c91ca439dd7fed46540365e38974d60717d919"
+  },
+  {
+    "file": "data\\analysis_outputs\\null_permutations_cherry.csv",
+    "bytes": 8274,
+    "sha256": "5650aae2acd36db2dfaeea7939c02cc2072df1482926e282b456d9755b3027e1"
+  },
+  {
+    "file": "data\\analysis_outputs\\null_summary_apple.json",
+    "bytes": 2368,
+    "sha256": "2ff2c5b27bb750ea4455329a3f8798ef25e0fb9f11d14f45ddbc389bddd9f1b1"
+  },
+  {
+    "file": "data\\analysis_outputs\\null_summary_cherry.json",
+    "bytes": 2454,
+    "sha256": "7563bebc500e5e41e443558cdd818671bb64d8d230a6b157568b3125c0d18556"
+  },
+  {
+    "file": "data\\analysis_outputs\\pedigree_validation_summary.json",
+    "bytes": 1833,
+    "sha256": "6f8b5f0c004c4b550797696e867de8934f13f2ed81aa413b6ca810db7871585e"
+  },
+  {
+    "file": "data\\analysis_outputs\\per_sample_all_sets.csv",
+    "bytes": 792609,
+    "sha256": "dc1a84a9b582889ec2a826cd8d6bd8da36556ff83f185f9a32bc9c5bd90e62ed"
+  },
+  {
+    "file": "data\\analysis_outputs\\r1_6_summary.json",
+    "bytes": 1488,
+    "sha256": "bef4cf1d2b8067871f3535942479cd4df5d3e17355cfba022dc8437bcd4308aa"
+  },
+  {
+    "file": "data\\analysis_outputs\\r1_7_summary.json",
+    "bytes": 6662,
+    "sha256": "1f9f347f1eadcdd42afc4ac21df301eae3290a148daa12749f4c3303dfcb5e26"
+  },
+  {
+    "file": "data\\analysis_outputs\\simulation_design.json",
+    "bytes": 2454,
+    "sha256": "71127fe73804fc76836f0e3d1180e42c3f7150ceda3d38882af15b0218d047dd"
+  },
+  {
+    "file": "data\\analysis_outputs\\simulation_empirical_zero_missing.csv",
+    "bytes": 3056,
+    "sha256": "a611c5bf89ddd85fb210eece05c0a0a0fbdfd61405e4a579aae53c943bc219fd"
+  },
+  {
+    "file": "data\\analysis_outputs\\simulation_performance.csv",
+    "bytes": 24825,
+    "sha256": "769d88ba133141110685f5df5b4db7036f4a6d492518097982a2daf92c81e10f"
+  },
+  {
+    "file": "data\\analysis_outputs\\simulation_reduced_unrelated_fpr_range.csv",
+    "bytes": 54,
+    "sha256": "bb133f2ab9efe08b61aaa48ceedb4eeb428adf5d0f61806b82bce5db3d49a924"
+  },
+  {
+    "file": "data\\analysis_outputs\\three_allele_rule_verification.json",
+    "bytes": 961,
+    "sha256": "27ec7f444bed9820d93e93d982c393bdf87d79522544a900c92c819dc59b08b9"
+  }
+]

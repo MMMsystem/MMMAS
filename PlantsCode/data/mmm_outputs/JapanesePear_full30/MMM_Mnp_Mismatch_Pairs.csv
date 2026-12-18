@@ -1,0 +1,191 @@
+﻿SampleID_1,SampleID_2,Mmn
+Akemizu,Kisui,2
+Akemizu,Hosui,0
+Akemizu,Kumoi,1
+Akemizu,Shinsui,0
+Akemizu,Tanzawa,2
+Akemizu,Chojuro,2
+Akemizu,Waseaka,2
+Akemizu,Niitaka,2
+Akemizu,Yoshikaori,2
+Akemizu,Akitaka,2
+Kisui,Shusui,1
+Kisui,Hiratsuka 17 gou,1
+Kisui,Hosui,0
+Kisui,Kosui,1
+Kisui,Kumoi,2
+Kisui,Shinsui,0
+Kisui,Tanzawa,2
+Kisui,Nijisseiki,1
+Kisui,Waseaka,2
+Kisui,Yoshikaori,2
+Kisui,Doitsu,2
+Kisui,Momoeduki,2
+Kisui,Hakko,2
+Kisui,Kogiku,1
+Kisui,Sanko,1
+Kisui,Tama,1
+Shusui,Hiratsuka 17 gou,0
+Shusui,Hosui,1
+Shusui,Kosui,0
+Shusui,Kumoi,1
+Shusui,Shinsui,2
+Shusui,Tanzawa,2
+Shusui,Nijisseiki,0
+Shusui,Chojuro,1
+Shusui,Waseaka,2
+Shusui,Echigonishiki,2
+Shusui,Yoshikaori,1
+Shusui,Ishiiwase,1
+Shusui,Momoeduki,0
+Shusui,Hakko,0
+Shusui,Kogiku,0
+Shusui,Sanko,1
+Shusui,Tama,1
+Hiratsuka 17 gou,Hosui,1
+Hiratsuka 17 gou,Kosui,0
+Hiratsuka 17 gou,Kumoi,1
+Hiratsuka 17 gou,Shinsui,2
+Hiratsuka 17 gou,Tanzawa,2
+Hiratsuka 17 gou,Nijisseiki,0
+Hiratsuka 17 gou,Chojuro,1
+Hiratsuka 17 gou,Waseaka,2
+Hiratsuka 17 gou,Echigonishiki,2
+Hiratsuka 17 gou,Yoshikaori,1
+Hiratsuka 17 gou,Ishiiwase,1
+Hiratsuka 17 gou,Momoeduki,0
+Hiratsuka 17 gou,Hakko,0
+Hiratsuka 17 gou,Kogiku,0
+Hiratsuka 17 gou,Sanko,1
+Hiratsuka 17 gou,Tama,1
+Hosui,Kosui,0
+Hosui,Kumoi,0
+Hosui,Shinsui,1
+Hosui,Nijisseiki,1
+Hosui,Chojuro,2
+Hosui,Atago,2
+Hosui,Echigonishiki,0
+Hosui,Niitaka,0
+Hosui,Yoshikaori,1
+Hosui,Ishiiwase,2
+Hosui,Akitaka,0
+Hosui,Momoeduki,0
+Hosui,Hakko,0
+Hosui,Kogiku,0
+Hosui,Sanko,2
+Hosui,Tama,2
+Kosui,Shinsui,0
+Kosui,Tanzawa,2
+Kosui,Nijisseiki,0
+Kosui,Chojuro,2
+Kosui,Waseaka,2
+Kosui,Echigonishiki,2
+Kosui,Niitaka,2
+Kosui,Yoshikaori,2
+Kosui,Akitaka,2
+Kosui,Momoeduki,0
+Kosui,Hakko,0
+Kosui,Kogiku,0
+Kosui,Sanko,0
+Kosui,Tama,0
+Kumoi,Shinsui,2
+Kumoi,Tanzawa,2
+Kumoi,Chojuro,0
+Kumoi,Waseaka,2
+Kumoi,Echigonishiki,2
+Kumoi,Niitaka,2
+Kumoi,Yoshikaori,0
+Kumoi,Ishiiwase,0
+Kumoi,Akitaka,2
+Shinsui,Nijisseiki,1
+Shinsui,Yoshikaori,2
+Shinsui,Doitsu,1
+Shinsui,Momoeduki,1
+Shinsui,Hakko,1
+Shinsui,Kogiku,0
+Shinsui,Sanko,1
+Shinsui,Tama,1
+Tanzawa,Waseaka,0
+Tanzawa,Ishiiwase,1
+Tanzawa,Doitsu,2
+Tanzawa,Yachiyo,0
+Tanzawa,Kogiku,2
+Nijisseiki,Chojuro,2
+Nijisseiki,Niitaka,2
+Nijisseiki,Shinko,0
+Nijisseiki,Yoshikaori,0
+Nijisseiki,Doitsu,2
+Nijisseiki,Akitaka,2
+Nijisseiki,Momoeduki,0
+Nijisseiki,Hakko,0
+Nijisseiki,Kogiku,0
+Nijisseiki,Sanko,1
+Nijisseiki,Tama,1
+Chojuro,Atago,0
+Chojuro,Echigonishiki,0
+Chojuro,Niitaka,0
+Chojuro,Yoshikaori,0
+Chojuro,Ishiiwase,1
+Chojuro,Doitsu,0
+Chojuro,Akitaka,0
+Chojuro,Momoeduki,2
+Chojuro,Hakko,2
+Chojuro,Kogiku,2
+Chojuro,Sanko,2
+Chojuro,Tama,2
+Waseaka,Ishiiwase,1
+Waseaka,Doitsu,2
+Waseaka,Yachiyo,0
+Waseaka,Kogiku,2
+Atago,Niitaka,2
+Atago,Shinko,2
+Atago,Amanogawa,0
+Atago,Ishiiwase,1
+Atago,Doitsu,1
+Atago,Akitaka,2
+Echigonishiki,Niitaka,1
+Echigonishiki,Shinko,2
+Echigonishiki,Amanogawa,0
+Echigonishiki,Imamuraaki,1
+Echigonishiki,Ishiiwase,1
+Echigonishiki,Doitsu,2
+Echigonishiki,Akitaka,1
+Echigonishiki,Kogiku,2
+Niitaka,Shinko,1
+Niitaka,Yoshikaori,1
+Niitaka,Amanogawa,0
+Niitaka,Imamuraaki,2
+Niitaka,Ishiiwase,2
+Niitaka,Doitsu,2
+Niitaka,Akitaka,0
+Niitaka,Kogiku,2
+Niitaka,Sanko,2
+Niitaka,Tama,2
+Shinko,Amanogawa,0
+Shinko,Ishiiwase,2
+Shinko,Akitaka,1
+Shinko,Momoeduki,2
+Shinko,Hakko,2
+Yoshikaori,Ishiiwase,2
+Yoshikaori,Doitsu,2
+Yoshikaori,Akitaka,1
+Yoshikaori,Kogiku,2
+Yoshikaori,Sanko,2
+Yoshikaori,Tama,2
+Amanogawa,Imamuraaki,0
+Amanogawa,Ishiiwase,2
+Amanogawa,Yachiyo,1
+Amanogawa,Akitaka,0
+Imamuraaki,Akitaka,2
+Ishiiwase,Yachiyo,1
+Ishiiwase,Akitaka,2
+Doitsu,Akitaka,2
+Akitaka,Kogiku,2
+Akitaka,Sanko,2
+Akitaka,Tama,2
+Momoeduki,Hakko,0
+Momoeduki,Kogiku,0
+Hakko,Kogiku,0
+Kogiku,Sanko,0
+Kogiku,Tama,0
+Sanko,Tama,0

@@ -1,0 +1,43 @@
+{
+  "apple": {
+    "N": 1083,
+    "matched_recorded_parent_offspring_pairs": 381,
+    "high_confidence_pairs": 335,
+    "PO_Mmn0_rate": 0.7217847769028871,
+    "PO_Mmn_le1_rate": 0.8582677165354331,
+    "other_pairs_Mmn0_rate_descriptive_not_unrelated": 0.0015797923213553763,
+    "PO_median_Mmn": 0.0,
+    "other_median_Mmn": 8.0,
+    "PO_median_Wang_r": 0.46995956550132395,
+    "other_median_Wang_r": -0.005002711399242837,
+    "AUC_minus_Mmn_PO_vs_other": 0.9551150956647908,
+    "AUC_DPS_similarity_PO_vs_other": 0.9515319603742318,
+    "AUC_Wang_r_PO_vs_other": 0.9535143828901084,
+    "limitation": "S3 is an external pedigree compilation, not an error-free truth set; non-PO pairs are not proven unrelated."
+  },
+  "Cox_Orange": {
+    "zero_mismatch_partners": 57,
+    "in_pedigree_table": 33,
+    "documented_direct_offspring": 32,
+    "documented_grand_offspring": 0,
+    "documented_parent": 0,
+    "documented_relatives_total": 32,
+    "interpretation_limit": "S3 records cover documented relationships only; absence from S3 is not evidence of unrelatedness."
+  },
+  "cherry": {
+    "N": 380,
+    "matched_recorded_parent_offspring_pairs": 84,
+    "high_confidence_pairs": 54,
+    "PO_Mmn0_rate": 0.7619047619047619,
+    "PO_Mmn_le1_rate": 0.9880952380952381,
+    "other_pairs_Mmn0_rate_descriptive_not_unrelated": 0.030851152573478296,
+    "PO_median_Mmn": 0.0,
+    "other_median_Mmn": 3.0,
+    "PO_median_Wang_r": 0.4760318984902687,
+    "other_median_Wang_r": 0.011534365196034548,
+    "AUC_minus_Mmn_PO_vs_other": 0.9618376790696258,
+    "AUC_DPS_similarity_PO_vs_other": 0.9494419198038195,
+    "AUC_Wang_r_PO_vs_other": 0.9632173212415406,
+    "limitation": "S3 is an external pedigree compilation, not an error-free truth set; non-PO pairs are not proven unrelated."
+  }
+}

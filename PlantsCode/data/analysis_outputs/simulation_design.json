@@ -1,0 +1,121 @@
+{
+  "seed": 20264209,
+  "pairs_per_relationship_per_scenario": 5000,
+  "relationships": [
+    "parent_offspring",
+    "full_sib",
+    "half_sib",
+    "unrelated"
+  ],
+  "loci": [
+    13,
+    15
+  ],
+  "error_rates_per_allele": [
+    0.0,
+    0.005,
+    0.01
+  ],
+  "missing_rates_per_diploid_genotype": [
+    0.0,
+    0.03,
+    0.1
+  ],
+  "polymorphism_regimes": {
+    "empirical": "observed species-pure apple allele-frequency vectors",
+    "reduced": "p_i^2 normalized within each locus, reducing allele evenness"
+  },
+  "truth_design": "parents and offspring are generated directly; no parent is inferred from MMM",
+  "missing_rule": "pair eligible when shared called loci >= ceil(0.8*L); rates use eligible pairs",
+  "interpretation": "Mmn<=1 is a parent-offspring screening rule; full-sib/half-sib rates are compatibility rates, not parentage errors.",
+  "realized_marker_informativeness": [
+    {
+      "regime": "empirical",
+      "n_loci": 13,
+      "mean_expected_heterozygosity": 0.836603163152247,
+      "mean_PIC": 0.8181776757618647,
+      "selected_zero_based_loci": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "regime": "empirical",
+      "n_loci": 15,
+      "mean_expected_heterozygosity": 0.8293598030381496,
+      "mean_PIC": 0.8110919997439474,
+      "selected_zero_based_loci": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "regime": "reduced",
+      "n_loci": 13,
+      "mean_expected_heterozygosity": 0.7003004762221655,
+      "mean_PIC": 0.665513956727501,
+      "selected_zero_based_loci": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "regime": "reduced",
+      "n_loci": 15,
+      "mean_expected_heterozygosity": 0.6712207994832333,
+      "mean_PIC": 0.638618553619182,
+      "selected_zero_based_loci": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    }
+  ]
+}

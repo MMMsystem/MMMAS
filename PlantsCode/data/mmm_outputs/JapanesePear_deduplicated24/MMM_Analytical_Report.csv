@@ -1,0 +1,40 @@
+﻿Category,Metric,Value,Criterion,Conclusion
+Basic information,Samples analysed (N),24,≥1,PASS
+Basic information,Markers analysed (L),18,≥5,PASS
+Basic information,Marker type,SSR,SSR/SNP,Identified
+Basic information,Total build time (s),0.36,-,Done
+System information,Operating system,Windows-11-10.0.26300-SP0,-,-
+System information,Processor model,"AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",-,-
+System information,CPU base frequency,2501 MHz,-,-
+System information,Physical cores,16,-,-
+System information,Logical cores,32,-,-
+System information,Total memory,31.22 GB,-,-
+System information,Available memory,13.12 GB,-,-
+System information,Python version,3.14.3,-,-
+System information,NumPy version,2.4.4,-,-
+System information,Pandas version,3.0.2,-,-
+System information,psutil version,7.2.2,-,-
+Algorithm information,Core algorithm,Vectorised parallel computation,-,Compliant with MMM specification
+Algorithm information,Time complexity,O(N²),-,Optimised
+Performance,Dataset size,24 × 18,-,-
+Performance,Total pairwise comparisons,276,-,-
+Performance,Total runtime (s),0.359,-,-
+Performance,Throughput (pairs/s),770,-,-
+Performance,Time per pair (microseconds),1299.20,-,-
+Performance,Time per sample (ms),14.94,-,-
+Performance,Peak memory (MB),181.64,-,-
+Performance,Peak CPU (%),2.89,-,-
+Performance,Chunk size,500,-,-
+Performance,Multithreading,Enabled,-,-
+Performance,Computation mode,Auto-selected,-,-
+Mathematical verification,Symmetry check,PASS,-,PASS
+Mathematical verification,Non-negativity check,PASS,-,PASS
+Mathematical verification,Boundedness check,PASS,-,PASS
+Mathematical verification,Integrality check,PASS,-,PASS
+Mathematical verification,Diagonal-rule check,PASS,-,PASS
+Mathematical verification,Final conclusion,All passed,All passed,All passed
+Grading analysis,Gap index (MGI),0.4000,-,-
+Grading analysis,Max Mmin,4,-,-
+Grading analysis,Zero-mismatch pairs,33,-,-
+Grading analysis,Duplicate sample pairs,0,-,-
+Grading analysis,Duplicate sample groups,0,-,-

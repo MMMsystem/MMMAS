@@ -1,0 +1,31 @@
+﻿SampleID,Mmin,MES_grade,Mmax,Mavg,Mzmp,Mzmp_list
+Akemizu,0,0,7,3.14,2,"Hosui,Shinsui"
+Kisui,0,0,8,2.79,2,"Hosui,Shinsui"
+Shusui,0,0,7,2.21,6,"Hiratsuka 17 gou,Kosui,Nijisseiki,Momoeduki,Hakko,Kogiku"
+Hiratsuka 17 gou,0,0,7,2.21,6,"Shusui,Kosui,Nijisseiki,Momoeduki,Hakko,Kogiku"
+Hosui,0,0,6,1.79,10,"Akemizu,Kisui,Kosui,Kumoi,Echigonishiki,Niitaka,Akitaka,Momoeduki,Hakko,Kogiku"
+Kosui,0,0,9,2.21,10,"Shusui,Hiratsuka 17 gou,Hosui,Shinsui,Nijisseiki,Momoeduki,Hakko,Kogiku,Sanko,Tama"
+Kumoi,0,0,5,2.45,4,"Hosui,Chojuro,Yoshikaori,Ishiiwase"
+Meigetsu,4,4,9,5.59,0,
+Shinsui,0,0,7,2.69,4,"Akemizu,Kisui,Kosui,Kogiku"
+Tanzawa,0,0,7,3.21,2,"Waseaka,Yachiyo"
+Seiryu,3,3,7,4.48,0,
+Nijisseiki,0,0,7,2.17,8,"Shusui,Hiratsuka 17 gou,Kosui,Shinko,Yoshikaori,Momoeduki,Hakko,Kogiku"
+Chojuro,0,0,6,2.14,7,"Kumoi,Atago,Echigonishiki,Niitaka,Yoshikaori,Doitsu,Akitaka"
+Waseaka,0,0,7,3.21,2,"Tanzawa,Yachiyo"
+Atago,0,0,7,3.41,2,"Chojuro,Amanogawa"
+Echigonishiki,0,0,5,2.48,3,"Hosui,Chojuro,Amanogawa"
+Niitaka,0,0,7,2.55,4,"Hosui,Chojuro,Amanogawa,Akitaka"
+Shinko,0,0,7,3.45,2,"Nijisseiki,Amanogawa"
+Yoshikaori,0,0,7,2.52,3,"Kumoi,Nijisseiki,Chojuro"
+Amanogawa,0,0,9,4.79,6,"Atago,Echigonishiki,Niitaka,Shinko,Imamuraaki,Akitaka"
+Imamuraaki,0,0,10,6.03,1,Amanogawa
+Ishiiwase,0,0,6,2.52,1,Kumoi
+Doitsu,0,0,6,3.24,1,Chojuro
+Yachiyo,0,0,7,3.55,2,"Tanzawa,Waseaka"
+Akitaka,0,0,7,2.55,4,"Hosui,Chojuro,Niitaka,Amanogawa"
+Momoeduki,0,0,10,2.9,7,"Shusui,Hiratsuka 17 gou,Hosui,Kosui,Nijisseiki,Hakko,Kogiku"
+Hakko,0,0,10,2.9,7,"Shusui,Hiratsuka 17 gou,Hosui,Kosui,Nijisseiki,Momoeduki,Kogiku"
+Kogiku,0,0,9,2.21,10,"Shusui,Hiratsuka 17 gou,Hosui,Kosui,Shinsui,Nijisseiki,Momoeduki,Hakko,Sanko,Tama"
+Sanko,0,0,9,3.21,3,"Kosui,Kogiku,Tama"
+Tama,0,0,9,3.21,3,"Kosui,Kogiku,Sanko"

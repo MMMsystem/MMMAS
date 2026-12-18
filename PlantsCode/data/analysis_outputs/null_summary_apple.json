@@ -1,0 +1,88 @@
+{
+  "species": "apple",
+  "N": 1085,
+  "n_loci": 15,
+  "loci": [
+    "Ch01h01",
+    "Ch01f07a",
+    "CH03d07",
+    "CH04c07",
+    "CH05f06",
+    "CH01f03b",
+    "GD12",
+    "CH02d08",
+    "CH02c09",
+    "CH02g09",
+    "CH01f02",
+    "COL",
+    "Hi02c07",
+    "CH04e05",
+    "GD147"
+  ],
+  "n_permutations": 100,
+  "seed": 20261209,
+  "minimum_shared_loci": 12,
+  "total_pairs": 588070,
+  "eligible_observed_pairs": 588068,
+  "observed_Mmn_eq_0": 1200,
+  "observed_Mmn_le_1": 2782,
+  "observed_hub_Mzmp": {
+    "Cox Orange": 57,
+    "Golden Delicious": 43,
+    "Kaiser Alexander": 25
+  },
+  "rule": "Within each locus, permute complete diploid genotypes among accessions. Mmn is evaluated only at shared called loci; eligible pairs have shared called loci >= ceil(0.8*L). Self pairs are excluded.",
+  "scope": "The permutation preserves locus-specific allele/genotype frequencies but breaks among-locus and among-accession associations. It does not model linkage, pedigree structure, clones, or collection structure. Exceedance is evidence against this specific chance baseline only.",
+  "Mmn_eq_0": {
+    "observed": 1200,
+    "expected_mean": 11.63,
+    "sd": 3.3140502852143467,
+    "P2.5": 7.0,
+    "P95": 18.049999999999997,
+    "P97.5": 19.52499999999999,
+    "max": 20,
+    "empirical_p_upper": 0.009900990099009901
+  },
+  "Mmn_le_1": {
+    "observed": 2782,
+    "expected_mean": 198.86,
+    "sd": 21.506409662369414,
+    "P2.5": 162.0,
+    "P95": 232.29999999999998,
+    "P97.5": 245.67499999999995,
+    "max": 254,
+    "empirical_p_upper": 0.009900990099009901
+  },
+  "hubs": {
+    "Cox Orange": {
+      "observed": 57,
+      "expected_mean": 0.02,
+      "sd": 0.14070529413628965,
+      "P2.5": 0.0,
+      "P95": 0.0,
+      "P97.5": 0.0,
+      "max": 1,
+      "empirical_p_upper": 0.009900990099009901
+    },
+    "Golden Delicious": {
+      "observed": 43,
+      "expected_mean": 0.0,
+      "sd": 0.0,
+      "P2.5": 0.0,
+      "P95": 0.0,
+      "P97.5": 0.0,
+      "max": 0,
+      "empirical_p_upper": 0.009900990099009901
+    },
+    "Kaiser Alexander": {
+      "observed": 25,
+      "expected_mean": 0.02,
+      "sd": 0.14070529413628968,
+      "P2.5": 0.0,
+      "P95": 0.0,
+      "P97.5": 0.0,
+      "max": 1,
+      "empirical_p_upper": 0.009900990099009901
+    }
+  }
+}

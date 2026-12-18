@@ -1,0 +1,48 @@
+{
+  "raw_n": 1404,
+  "final_n": 1085,
+  "polyploid_or_3plus_union_n": 319,
+  "polyploid_and_3plus_overlap_n": 129,
+  "remaining_after_union_filter_n": 1085,
+  "ploidy_counts": {
+    "2n": 681,
+    "NaN": 593,
+    "3n": 127,
+    "4n": 3
+  },
+  "has_3plus_n": 318,
+  "ploidy_by_3plus": {
+    "false": {
+      "2n": 671,
+      "3n": 1,
+      "4n": 0
+    },
+    "true": {
+      "2n": 10,
+      "3n": 126,
+      "4n": 3
+    }
+  },
+  "exact_name_in_final_n": 946,
+  "raw_not_final_n": 458,
+  "raw_not_final_by_ploidy": {
+    "3n": 127,
+    "2n": 95,
+    "4n": 3
+  },
+  "raw_not_final_with_3plus_n": 318,
+  "raw_2n_not_final_n": 95,
+  "raw_2n_not_final_with_3plus_n": 10,
+  "examples_2n_not_final_3plus": [
+    "M9",
+    "Mutterapfel",
+    "Betzinger Grünapfel",
+    "Pott's Seedling",
+    "Bessemânka Mičurinskaâ",
+    "Falstaff",
+    "Nabella",
+    "Pillnitzer Roter 1",
+    "Heimeldinger",
+    "Sauergrauech"
+  ]
+}

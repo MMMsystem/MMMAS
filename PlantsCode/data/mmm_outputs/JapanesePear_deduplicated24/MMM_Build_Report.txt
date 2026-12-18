@@ -1,0 +1,105 @@
+================================================================================
+          Mendelian Mismatch Matrix (MMM) Analysis Report
+================================================================================
+
+Analysis time: 2026-12-11 09:20:36
+Marker type: SSR
+Samples: 24
+Markers: 18
+Total time: 0.51s
+
+================================================================================
+System configuration:
+================================================================================
+  Operating system: Windows-11-10.0.26300-SP0
+  Processor model: AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+  CPU base frequency: 2501 MHz
+  Physical cores: 16
+  Logical cores: 32
+  Total memory: 31.22 GB
+  Available memory: 13.12 GB
+  Python version: 3.14.3
+
+================================================================================
+Software environment:
+================================================================================
+  NumPy version: 2.4.4
+  Pandas version: 3.0.2
+  psutil version: 7.2.2
+
+================================================================================
+Performance metrics (for publication reference):
+================================================================================
+  Dataset size: 24 × 18
+  Total pairwise comparisons: 276
+  Total runtime (s): 0.510
+  Throughput (pairs/s): 541
+  Time per pair (us): 1847.77
+  Time per sample (ms): 21.25
+  Peak memory (MB): 182.88
+  Peak CPU (%): 2.90
+  Chunk size: 500
+  Multithreading: Enabled
+  Computation mode: Auto-selected
+
+--------------------------------------------------------------------------------
+[Five-fold mathematical verification]
+--------------------------------------------------------------------------------
+  ✓ Symmetry check: PASS
+  ✓ Non-negativity check: PASS
+  ✓ Boundedness check: PASS
+  ✓ Integrality check: PASS
+  ✓ Diagonal-rule check: PASS
+
+  Final conclusion: all checks passed
+
+================================================================================
+Output files:
+================================================================================
+  • MMM_Matrix.csv
+  • MMM_Effective_Loci_Matrix.csv
+  • MMM_Mmr_Matrix.csv
+  • MMM_Mnp_Mismatch_Pairs.csv
+  • MMM_Analytical_Report.csv
+  • MMM_Build_Report.txt
+  • MMM_basic.csv
+  • MMM_Grading_Summary.csv
+  • MMM_MGI.txt
+  • MMM_Zero_Mismatch_Pairs.csv
+  • MMM_Duplicate_Samples.csv
+  • MMM_Duplicate_Groups.csv
+  • MMM_only_data.csv
+  • MMM_frequency.csv
+
+[File descriptions]
+  • MMM_Matrix.csv           - Mismatch matrix (N x N symmetric, diagonal NA)
+  • MMM_Effective_Loci_Matrix.csv - Effective-loci matrix (N x N)
+  • MMM_Mmr_Matrix.csv       - Mendelian mismatch-rate matrix (N x N)
+  • MMM_Mnp_Mismatch_Pairs.csv - Low-mismatch cultivar pairs (M<=2, usable for kinship screening)
+  • MMM_Analytical_Report.csv - Analytical report (run parameters + verification + grading summary)
+  • MMM_Build_Report.txt     - Build report (text format)
+  • MMM_basic.csv            - Per-accession index table (incl. Mzmp and zero-mismatch partner list)
+  • MMM_Grading_Summary.csv  - Grading summary (Dk/Ck counts and members per grade)
+  • MMM_MGI.txt              - Mendelian Grade-gap Index (grading-continuity metric)
+  • MMM_Zero_Mismatch_Pairs.csv - Zero-mismatch pairs (flagged by Mmmd)
+  • MMM_Duplicate_Samples.csv - Duplicate sample pairs (Mmmd=1)
+  • MMM_Duplicate_Groups.csv - Duplicate sample groups (union-find merged)
+  • MMM_only_data.csv        - Deduplicated data (first member kept per group; ready for downstream analysis)
+  • MMM_frequency.csv        - Frequency distribution (Mmn/Mmin/Mzmp/Mavg)
+
+================================================================================
+Per-phase timing and resource summary:
+================================================================================
+  Phase                                                    Time (s)         Max memory (MB)     Max CPU (%)
+  ------------------------------------------------------------------------------
+  Phase 1: Data loading and format detection                                     0.01           181.09          N/A
+  Phase 2: Genotype-array construction                                       0.00           181.17          N/A
+  Phase 3: Mendelian mismatch-matrix computation                                     0.01           181.35         1.93
+  Phase 4: Matrix verification                                          0.00           181.42         1.93
+  Phase 5: Dk grading                                        0.00           181.47          N/A
+  Phase 5b: Zero-mismatch pair and Mmmd detection                                  0.00           181.53         0.97
+  Phase 6: Grading analysis                                          0.00           181.64         2.89
+  Phase 7: Report generation                                          0.12           182.88         2.90
+  ------------------------------------------------------------------------------
+  Total time: 0.51s
+================================================================================

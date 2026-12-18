@@ -1,0 +1,25 @@
+{
+  "n_confirmed_pairs": 335,
+  "total_mismatches_full": 79,
+  "total_mismatches_no_CH02g09": 38,
+  "mean_Mmn_full": 0.23582089552238805,
+  "mean_Mmn_no_CH02g09": 0.11343283582089553,
+  "mismatch_free_full": 275,
+  "mismatch_free_no_CH02g09": 312,
+  "dist_full": {
+    "0": 275,
+    "1": 51,
+    "2": 4,
+    "3": 3,
+    "5": 1,
+    "6": 1
+  },
+  "dist_no_CH02g09": {
+    "0": 312,
+    "1": 15,
+    "2": 4,
+    "3": 2,
+    "4": 1,
+    "5": 1
+  }
+}

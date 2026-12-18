@@ -1,0 +1,506 @@
+[
+ {
+  "child": "Alma",
+  "role": "mother",
+  "parent": "Rube",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Alma",
+  "role": "father",
+  "parent": "Allers Späte",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Annabella",
+  "role": "mother",
+  "parent": "Rube",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Areko",
+  "role": "mother",
+  "parent": "Kordia",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Areko",
+  "role": "father",
+  "parent": "Regina",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Bianca",
+  "role": "mother",
+  "parent": "Rube",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Bianca",
+  "role": "father",
+  "parent": "Allers Späte",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Erika",
+  "role": "mother",
+  "parent": "Rube",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Erika",
+  "role": "father",
+  "parent": "Stechmanns Bunte",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Ferbolus",
+  "role": "mother",
+  "parent": "Hedelfinger Riesenkirsche",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Ferbolus",
+  "role": "father",
+  "parent": "Reverchon",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Ferobri",
+  "role": "mother",
+  "parent": "Burlat",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Ferobri",
+  "role": "father",
+  "parent": "Fercer",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Glacier",
+  "role": "mother",
+  "parent": "Stella",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Glacier",
+  "role": "father",
+  "parent": "Burlat",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Habunt",
+  "role": "mother",
+  "parent": "Valeska",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Habunt",
+  "role": "father",
+  "parent": "Sunburst",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Johanna",
+  "role": "mother",
+  "parent": "Schneiders Späte Knorpelkirsche",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Johanna",
+  "role": "father",
+  "parent": "Rube",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Karina",
+  "role": "mother",
+  "parent": "Schneiders Späte Knorpelkirsche",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Karina",
+  "role": "father",
+  "parent": "Rube",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Lapins",
+  "role": "mother",
+  "parent": "Van",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Lapins",
+  "role": "father",
+  "parent": "Stella",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Merton Bounty",
+  "role": "mother",
+  "parent": "Elton",
+  "trio": "Trio; Trio Confidence=*"
+ },
+ {
+  "child": "Merton Bounty",
+  "role": "father",
+  "parent": "Schreckenskirsche",
+  "trio": "Trio; Trio Confidence=*"
+ },
+ {
+  "child": "Müncheberger Fruehernte",
+  "role": "mother",
+  "parent": "Flamentiner",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Müncheberger Fruehernte",
+  "role": "father",
+  "parent": "Früheste der Mark",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Nafrina",
+  "role": "mother",
+  "parent": "Werdersche Frühe",
+  "trio": "Trio; Trio Confidence=-"
+ },
+ {
+  "child": "Nafrina",
+  "role": "father",
+  "parent": "Büttners Rote Knorpelkirsche",
+  "trio": "Trio; Trio Confidence=-"
+ },
+ {
+  "child": "Namada",
+  "role": "mother",
+  "parent": "Badeborner Schwarze Knorpelkirsche",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Namada",
+  "role": "father",
+  "parent": "Rivers Frühe",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "New Star",
+  "role": "mother",
+  "parent": "Van",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "New Star",
+  "role": "father",
+  "parent": "Stella",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Oktavia",
+  "role": "mother",
+  "parent": "Schneiders Späte Knorpelkirsche",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Oktavia",
+  "role": "father",
+  "parent": "Rube",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Rainier",
+  "role": "mother",
+  "parent": "Bing",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Rainier",
+  "role": "father",
+  "parent": "Van",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Regina",
+  "role": "mother",
+  "parent": "Schneiders Späte Knorpelkirsche",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Regina",
+  "role": "father",
+  "parent": "Rube",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Ria",
+  "role": "mother",
+  "parent": "Kordia",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Ria",
+  "role": "father",
+  "parent": "Vic",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Somerset",
+  "role": "mother",
+  "parent": "Van",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Somerset",
+  "role": "father",
+  "parent": "Vic",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Summit",
+  "role": "mother",
+  "parent": "Van",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Summit",
+  "role": "father",
+  "parent": "Sam",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Sunburst",
+  "role": "mother",
+  "parent": "Van",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Sunburst",
+  "role": "father",
+  "parent": "Stella",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Sylvia",
+  "role": "mother",
+  "parent": "Van",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Sylvia",
+  "role": "father",
+  "parent": "Sam",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Techlovan",
+  "role": "mother",
+  "parent": "Van",
+  "trio": "Trio; Trio Confidence=*"
+ },
+ {
+  "child": "Techlovan",
+  "role": "father",
+  "parent": "Kordia",
+  "trio": "Trio; Trio Confidence=*"
+ },
+ {
+  "child": "Valeska",
+  "role": "mother",
+  "parent": "Rube",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Valeska",
+  "role": "father",
+  "parent": "Stechmanns Bunte",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Vanda",
+  "role": "mother",
+  "parent": "Van",
+  "trio": "Trio; Trio Confidence=*"
+ },
+ {
+  "child": "Vanda",
+  "role": "father",
+  "parent": "Kordia",
+  "trio": "Trio; Trio Confidence=*"
+ },
+ {
+  "child": "Vega",
+  "role": "mother",
+  "parent": "Bing",
+  "trio": "Trio; Trio Confidence=*"
+ },
+ {
+  "child": "Vega",
+  "role": "father",
+  "parent": "Victor",
+  "trio": "Trio; Trio Confidence=*"
+ },
+ {
+  "child": "Viola",
+  "role": "mother",
+  "parent": "Schneiders Späte Knorpelkirsche",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Viola",
+  "role": "father",
+  "parent": "Rube",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Vista",
+  "role": "mother",
+  "parent": "Hedelfinger Riesenkirsche",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Vista",
+  "role": "father",
+  "parent": "Victor",
+  "trio": "Trio; Trio Confidence=+"
+ },
+ {
+  "child": "Beata",
+  "role": "mother",
+  "parent": "Lambert",
+  "trio": "Pair Mother; Trio Confidence=*"
+ },
+ {
+  "child": "Chelan",
+  "role": "mother",
+  "parent": "Stella",
+  "trio": "Pair Mother; Trio Confidence=*"
+ },
+ {
+  "child": "Chinook",
+  "role": "mother",
+  "parent": "Bing",
+  "trio": "Pair Mother; Trio Confidence=*"
+ },
+ {
+  "child": "Ferprime",
+  "role": "mother",
+  "parent": "Fercer",
+  "trio": "Pair Mother; Trio Confidence=*"
+ },
+ {
+  "child": "Katalin",
+  "role": "mother",
+  "parent": "Schneiders Späte Knorpelkirsche",
+  "trio": "Pair Mother; Trio Confidence=-"
+ },
+ {
+  "child": "Lambert",
+  "role": "mother",
+  "parent": "Große Prinzessin",
+  "trio": "Pair Mother; Trio Confidence=*"
+ },
+ {
+  "child": "Lamida",
+  "role": "mother",
+  "parent": "Lambert",
+  "trio": "Pair Mother; Trio Confidence=+"
+ },
+ {
+  "child": "Larian",
+  "role": "mother",
+  "parent": "Lambert",
+  "trio": "Pair Mother; Trio Confidence=*"
+ },
+ {
+  "child": "Merchant",
+  "role": "mother",
+  "parent": "Merton Glory",
+  "trio": "Pair Mother; Trio Confidence=+"
+ },
+ {
+  "child": "Merla",
+  "role": "mother",
+  "parent": "Merton Late",
+  "trio": "Pair Mother; Trio Confidence=*"
+ },
+ {
+  "child": "Mermat",
+  "role": "mother",
+  "parent": "Merton Glory",
+  "trio": "Pair Mother; Trio Confidence=*"
+ },
+ {
+  "child": "Merpet",
+  "role": "mother",
+  "parent": "Merton Glory",
+  "trio": "Pair Mother; Trio Confidence=*"
+ },
+ {
+  "child": "Nalitta",
+  "role": "mother",
+  "parent": "Querfurter Königskirsche",
+  "trio": "Pair Mother; Trio Confidence=*"
+ },
+ {
+  "child": "Sodus",
+  "role": "mother",
+  "parent": "Große Prinzessin",
+  "trio": "Pair Mother; Trio Confidence=*"
+ },
+ {
+  "child": "Stella",
+  "role": "mother",
+  "parent": "Lambert",
+  "trio": "Pair Mother; Trio Confidence=*"
+ },
+ {
+  "child": "Vic",
+  "role": "mother",
+  "parent": "Bing",
+  "trio": "Pair Mother; Trio Confidence=+"
+ },
+ {
+  "child": "Bing",
+  "role": "father",
+  "parent": "Große Prinzessin",
+  "trio": "Pair Father; Trio Confidence=*"
+ },
+ {
+  "child": "Fernier",
+  "role": "father",
+  "parent": "Rainier",
+  "trio": "Pair Father; Trio Confidence=*"
+ },
+ {
+  "child": "Merton Favourite",
+  "role": "father",
+  "parent": "Schreckenskirsche",
+  "trio": "Pair Father; Trio Confidence=*"
+ },
+ {
+  "child": "Merton Glory",
+  "role": "father",
+  "parent": "Noble",
+  "trio": "Pair Father; Trio Confidence=*"
+ },
+ {
+  "child": "Merton Late",
+  "role": "father",
+  "parent": "Große Prinzessin",
+  "trio": "Pair Father; Trio Confidence=*"
+ },
+ {
+  "child": "Sandra Rose",
+  "role": "father",
+  "parent": "Sunburst",
+  "trio": "Pair Father; Trio Confidence=*"
+ },
+ {
+  "child": "Swing",
+  "role": "father",
+  "parent": "Stella",
+  "trio": "Pair Father; Trio Confidence=-"
+ }
+]

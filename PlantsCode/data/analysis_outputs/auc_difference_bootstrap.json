@@ -1,0 +1,82 @@
+[
+  {
+    "species": "apple",
+    "n_species_pure": 1083,
+    "n_PO_pairs": 381,
+    "n_other_pairs": 585520,
+    "B": 2000,
+    "seed": 20267509,
+    "AUC_point": {
+      "AUC_minus_Mmn": 0.9551150956647908,
+      "AUC_DPS_similarity": 0.9515319603742318,
+      "AUC_Wang_r": 0.9535143828901084
+    },
+    "AUC_minus_Mmn_CI95": [
+      0.9399098295178049,
+      0.969084139411803
+    ],
+    "AUC_DPS_similarity_CI95": [
+      0.9363208146362665,
+      0.9658873156225357
+    ],
+    "AUC_Wang_r_CI95": [
+      0.9381521253154429,
+      0.9679934376029886
+    ],
+    "dAUC_minusMmn_minus_DPS_CI95": [
+      0.0002064740487761674,
+      0.006999074829148976
+    ],
+    "dAUC_minusMmn_minus_DPS_covers_zero": false,
+    "dAUC_minusMmn_minus_Wang_CI95": [
+      -0.0018612060383592338,
+      0.005152082439047789
+    ],
+    "dAUC_minusMmn_minus_Wang_covers_zero": true,
+    "dAUC_DPS_minus_Wang_CI95": [
+      -0.004069058990209632,
+      -5.304637123593002e-05
+    ],
+    "dAUC_DPS_minus_Wang_covers_zero": false
+  },
+  {
+    "species": "cherry",
+    "n_species_pure": 380,
+    "n_PO_pairs": 84,
+    "n_other_pairs": 71926,
+    "B": 2000,
+    "seed": 20267510,
+    "AUC_point": {
+      "AUC_minus_Mmn": 0.9618376790696258,
+      "AUC_DPS_similarity": 0.9494419198038195,
+      "AUC_Wang_r": 0.9632173212415406
+    },
+    "AUC_minus_Mmn_CI95": [
+      0.9426553481554454,
+      0.9742173007178011
+    ],
+    "AUC_DPS_similarity_CI95": [
+      0.9236020064603435,
+      0.9661492780940201
+    ],
+    "AUC_Wang_r_CI95": [
+      0.9386938837105068,
+      0.977461741846448
+    ],
+    "dAUC_minusMmn_minus_DPS_CI95": [
+      0.0020059762149722132,
+      0.024217011068254062
+    ],
+    "dAUC_minusMmn_minus_DPS_covers_zero": false,
+    "dAUC_minusMmn_minus_Wang_CI95": [
+      -0.007953530364541384,
+      0.005940803246193445
+    ],
+    "dAUC_minusMmn_minus_Wang_covers_zero": true,
+    "dAUC_DPS_minus_Wang_CI95": [
+      -0.021673192884750576,
+      -0.006542651557884106
+    ],
+    "dAUC_DPS_minus_Wang_covers_zero": false
+  }
+]

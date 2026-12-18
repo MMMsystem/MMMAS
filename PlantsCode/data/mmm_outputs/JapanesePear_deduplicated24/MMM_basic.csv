@@ -1,0 +1,25 @@
+﻿SampleID,Mmin,MES_grade,Mmax,Mavg,Mzmp,Mzmp_list
+Akemizu,0,0,7,3.17,2,"Hosui,Shinsui"
+Kisui,0,0,8,3.04,2,"Hosui,Shinsui"
+Hiratsuka 17 gou,0,0,7,2.52,3,"Nijisseiki,Hakko,Kogiku"
+Hosui,0,0,6,1.96,7,"Akemizu,Kisui,Kumoi,Echigonishiki,Akitaka,Hakko,Kogiku"
+Kumoi,0,0,5,2.43,4,"Hosui,Chojuro,Yoshikaori,Ishiiwase"
+Meigetsu,4,4,9,5.61,0,
+Shinsui,0,0,7,2.91,3,"Akemizu,Kisui,Kogiku"
+Tanzawa,0,0,7,3.3,1,Yachiyo
+Seiryu,3,3,7,4.48,0,
+Nijisseiki,0,0,7,2.48,5,"Hiratsuka 17 gou,Shinko,Yoshikaori,Hakko,Kogiku"
+Chojuro,0,0,6,2.26,6,"Kumoi,Atago,Echigonishiki,Yoshikaori,Doitsu,Akitaka"
+Atago,0,0,7,3.26,2,"Chojuro,Amanogawa"
+Echigonishiki,0,0,5,2.43,3,"Hosui,Chojuro,Amanogawa"
+Shinko,0,0,7,3.43,2,"Nijisseiki,Amanogawa"
+Yoshikaori,0,0,7,2.65,3,"Kumoi,Nijisseiki,Chojuro"
+Amanogawa,0,0,9,4.43,5,"Atago,Echigonishiki,Shinko,Imamuraaki,Akitaka"
+Imamuraaki,0,0,10,5.7,1,Amanogawa
+Ishiiwase,0,0,6,2.52,1,Kumoi
+Doitsu,0,0,6,3.17,1,Chojuro
+Yachiyo,0,0,7,3.61,1,Tanzawa
+Akitaka,0,0,7,2.52,3,"Hosui,Chojuro,Amanogawa"
+Hakko,0,0,10,3.26,4,"Hiratsuka 17 gou,Hosui,Nijisseiki,Kogiku"
+Kogiku,0,0,9,2.61,6,"Hiratsuka 17 gou,Hosui,Shinsui,Nijisseiki,Hakko,Sanko"
+Sanko,0,0,9,3.61,1,Kogiku

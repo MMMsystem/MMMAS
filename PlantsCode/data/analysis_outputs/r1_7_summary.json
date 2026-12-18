@@ -1,0 +1,202 @@
+{
+  "design": {
+    "seed_list": [
+      20268209,
+      20268210,
+      20268211,
+      20268212,
+      20268213,
+      20268214,
+      20268215,
+      20268216,
+      20268217,
+      20268218,
+      20268219,
+      20268220,
+      20268221,
+      20268222,
+      20268223,
+      20268224,
+      20268225,
+      20268226,
+      20268227,
+      20268228
+    ],
+    "k_values": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "n_seeds": 20,
+    "method": "Species-pure subsets; corrected DPS=1-shared alleles/(2*shared called loci); complete eligible-pair subset; classical PCoA; KMeans over positive axes covering 90% positive eigenvalue mass.",
+    "scope": "Exploratory mismatch-based classification only; no STRUCTURE/DAPC equivalence, breeding value, conservation priority, or lineage-bridge inference."
+  },
+  "species": {
+    "apple": {
+      "N_species_pure": 1083,
+      "N_clustered_complete_DPS": 1082,
+      "removed_for_incomplete_DPS": [
+        "MD_0966"
+      ],
+      "PCoA": {
+        "positive_axes_available": 214,
+        "negative_eigenvalue_axes": 867,
+        "axes_retained": 91,
+        "positive_eigenvalue_fraction_retained": 0.9023730943502498,
+        "first_five_positive_eigenvalue_fraction": 0.1573907277016544,
+        "minimum_eigenvalue": -0.7869753976637697,
+        "note": "PCoA uses the corrected DPS; KMeans is exploratory and is not STRUCTURE or DAPC."
+      },
+      "hub_summary": [
+        {
+          "hub": "Kaiser Alexander",
+          "k": 2,
+          "partners": 25,
+          "partner_clusters_min": 2,
+          "partner_clusters_median": 2.0,
+          "partner_clusters_max": 2,
+          "same_cluster_fraction_min": 0.76,
+          "same_cluster_fraction_median": 0.84,
+          "same_cluster_fraction_max": 0.84
+        },
+        {
+          "hub": "Kaiser Alexander",
+          "k": 3,
+          "partners": 25,
+          "partner_clusters_min": 1,
+          "partner_clusters_median": 2.0,
+          "partner_clusters_max": 3,
+          "same_cluster_fraction_min": 0.44,
+          "same_cluster_fraction_median": 0.88,
+          "same_cluster_fraction_max": 1.0
+        },
+        {
+          "hub": "Kaiser Alexander",
+          "k": 4,
+          "partners": 25,
+          "partner_clusters_min": 1,
+          "partner_clusters_median": 2.0,
+          "partner_clusters_max": 3,
+          "same_cluster_fraction_min": 0.28,
+          "same_cluster_fraction_median": 0.94,
+          "same_cluster_fraction_max": 1.0
+        },
+        {
+          "hub": "Kaiser Alexander",
+          "k": 5,
+          "partners": 25,
+          "partner_clusters_min": 1,
+          "partner_clusters_median": 1.0,
+          "partner_clusters_max": 4,
+          "same_cluster_fraction_min": 0.28,
+          "same_cluster_fraction_median": 1.0,
+          "same_cluster_fraction_max": 1.0
+        },
+        {
+          "hub": "Cox Orange",
+          "k": 2,
+          "partners": 57,
+          "partner_clusters_min": 1,
+          "partner_clusters_median": 1.0,
+          "partner_clusters_max": 1,
+          "same_cluster_fraction_min": 1.0,
+          "same_cluster_fraction_median": 1.0,
+          "same_cluster_fraction_max": 1.0
+        },
+        {
+          "hub": "Cox Orange",
+          "k": 3,
+          "partners": 57,
+          "partner_clusters_min": 1,
+          "partner_clusters_median": 1.0,
+          "partner_clusters_max": 2,
+          "same_cluster_fraction_min": 0.42105263157894735,
+          "same_cluster_fraction_median": 1.0,
+          "same_cluster_fraction_max": 1.0
+        },
+        {
+          "hub": "Cox Orange",
+          "k": 4,
+          "partners": 57,
+          "partner_clusters_min": 1,
+          "partner_clusters_median": 1.0,
+          "partner_clusters_max": 2,
+          "same_cluster_fraction_min": 0.9473684210526315,
+          "same_cluster_fraction_median": 1.0,
+          "same_cluster_fraction_max": 1.0
+        },
+        {
+          "hub": "Cox Orange",
+          "k": 5,
+          "partners": 57,
+          "partner_clusters_min": 1,
+          "partner_clusters_median": 2.0,
+          "partner_clusters_max": 4,
+          "same_cluster_fraction_min": 0.5789473684210527,
+          "same_cluster_fraction_median": 0.9824561403508771,
+          "same_cluster_fraction_max": 1.0
+        },
+        {
+          "hub": "Golden Delicious",
+          "k": 2,
+          "partners": 43,
+          "partner_clusters_min": 2,
+          "partner_clusters_median": 2.0,
+          "partner_clusters_max": 2,
+          "same_cluster_fraction_min": 0.3023255813953488,
+          "same_cluster_fraction_median": 0.4418604651162791,
+          "same_cluster_fraction_max": 0.4418604651162791
+        },
+        {
+          "hub": "Golden Delicious",
+          "k": 3,
+          "partners": 43,
+          "partner_clusters_min": 3,
+          "partner_clusters_median": 3.0,
+          "partner_clusters_max": 3,
+          "same_cluster_fraction_min": 0.20930232558139536,
+          "same_cluster_fraction_median": 0.4418604651162791,
+          "same_cluster_fraction_max": 0.8372093023255814
+        },
+        {
+          "hub": "Golden Delicious",
+          "k": 4,
+          "partners": 43,
+          "partner_clusters_min": 2,
+          "partner_clusters_median": 4.0,
+          "partner_clusters_max": 4,
+          "same_cluster_fraction_min": 0.23255813953488372,
+          "same_cluster_fraction_median": 0.5813953488372093,
+          "same_cluster_fraction_max": 0.9767441860465116
+        },
+        {
+          "hub": "Golden Delicious",
+          "k": 5,
+          "partners": 43,
+          "partner_clusters_min": 1,
+          "partner_clusters_median": 4.0,
+          "partner_clusters_max": 5,
+          "same_cluster_fraction_min": 0.18604651162790697,
+          "same_cluster_fraction_median": 0.6744186046511628,
+          "same_cluster_fraction_max": 1.0
+        }
+      ]
+    },
+    "cherry": {
+      "N_species_pure": 380,
+      "N_clustered_complete_DPS": 380,
+      "removed_for_incomplete_DPS": [],
+      "PCoA": {
+        "positive_axes_available": 83,
+        "negative_eigenvalue_axes": 295,
+        "axes_retained": 39,
+        "positive_eigenvalue_fraction_retained": 0.9009802906585141,
+        "first_five_positive_eigenvalue_fraction": 0.2938813862922634,
+        "minimum_eigenvalue": -0.47132966418463357,
+        "note": "PCoA uses the corrected DPS; KMeans is exploratory and is not STRUCTURE or DAPC."
+      },
+      "hub_summary": []
+    }
+  }
+}

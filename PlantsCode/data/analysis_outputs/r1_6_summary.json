@@ -1,0 +1,25 @@
+{
+  "N_full_cherry": 383,
+  "n_loci": 13,
+  "minimum_shared_loci": 11,
+  "observed_zero_mismatch_pairs": 2283,
+  "Mmmd_positive_pairs": 1,
+  "direct_hash_positive_pairs_among_zero_mismatch": 1,
+  "classification_agreement_among_zero_mismatch_pairs": 1.0,
+  "Mmmd_only_pairs": 0,
+  "hash_only_pairs": 0,
+  "Mmmd_positive_pair_names": [
+    {
+      "SampleID_1": "Büttners Rote Knorpelkirsche",
+      "SampleID_2": "Querfurter Königskirsche"
+    }
+  ],
+  "documented_parent_offspring_pairs_with_Mmn0": 64,
+  "documented_non_identical_PO_negative_controls": 64,
+  "documented_non_identical_PO_Mmmd_false_positives": 0,
+  "documented_non_identical_PO_hash_positives": 0,
+  "direct_hash_definition": "unordered allele pair at every locus; missing calls remain explicit -1/-1 values",
+  "Mmmd_definition": "Mmn=0 plus identical mismatch counts against every third-party accession",
+  "literature_scope": "Reim et al. (2023), Plants 12:205, DOI 10.3390/plants12010205: the main text reports 100% identical allelic patterns for Querfurter Königskirsche and Büttners Rote Knorpelkirsche, while warning that phenotype-differentiated accessions may be false duplications. No claim of independently verified synonymy or supplementary-table allele recount is made here.",
+  "interpretation": "Mmmd is an ancillary summary of the same mismatch matrix; direct multilocus genotype comparison is the simpler confirmation method. No speed or reliability advantage is claimed."
+}

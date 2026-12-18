@@ -1,0 +1,3 @@
+MGI (Matrix Gap Index) = 0.4000
+Max Mmin = 4
+Total Samples = 30
