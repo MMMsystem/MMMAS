@@ -39,6 +39,9 @@ PlantsCode/
 │   ├── analysis_outputs/        per-analysis output tables and summaries
 │   ├── reference_fig3/          original round-1 Figure 3 (source canvas for regenerate_fig3b.py)
 │   └── mmm_outputs/             full MMMAS run outputs per collection (incl. v1.5 re-runs)
+├── docs/
+│   └── AlleleShare_v1.5/        validation of the v1.5 AlleleShare/SharedLoci annotation
+│                                columns (Stella-family check, single-locus divergence)
 └── results/
     └── cross_analysis_verification.json   unified end-to-end re-check of all headline numbers
 ```
@@ -76,6 +79,8 @@ PlantsCode/
     ├── mmm_outputs/       per-accession MMM outputs (main + nested panels 5–17 SSR
     │                      + per-locus allele frequencies)
     ├── reference_fig3/    original round-1 Figure 3 (source canvas for regenerate_fig3b.py)
+    ├── docs/
+    │   └── AlleleShare_v1.5/   validation of the v1.5 AlleleShare/SharedLoci columns
     └── analysis_outputs/  all JSON/CSV outputs cited in the response letters
 ```
 
@@ -101,3 +106,11 @@ python regenerate_fig3b.py                    # Figure 3b
 All quantitative claims in the response letters are backed by files in
 `data/analysis_outputs/`; `verify_all_analyses.py` re-derives each headline
 number from the raw inputs.
+
+**Software-feature validation.** `docs/AlleleShare_v1.5/` documents the
+definition, validation, and interpretation of the `SharedLoci` / `AlleleShare`
+annotation columns added in MMMAS v1.5.0 (Stella-family check on the sweet-cherry
+13-SSR panel and a single-locus divergence summary). It validates exactly the
+columns carried by the v1.5 re-run outputs under `data/mmm_outputs/v15_*/`; it is
+a software documentation supplement, not response evidence (the response letters
+do not cite it).

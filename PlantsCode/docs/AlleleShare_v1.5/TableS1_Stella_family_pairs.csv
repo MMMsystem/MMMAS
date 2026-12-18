@@ -1,0 +1,15 @@
+﻿SampleID_1,SampleID_2,Mmn,AlleleShare,Documented relationship
+Lapins,Summit,0,0.8846,coancestry via Van/Stella lineage
+Lapins,Sumste,0,0.8846,half-sibs (share Stella)
+Lapins,New Star,0,0.8462,close kin (Summerland gene pool)
+New Star,Summit,0,0.8077,close kin (Summerland gene pool)
+Summit,Sumste,0,0.8077,parent-offspring (Sumste = Stella × Summit)
+New Star,Sumste,0,0.7692,close kin (Summerland gene pool)
+Lapins,Van,0,0.7308,parent-offspring (Lapins = Van × Stella)
+New Star,Stella,0,0.7308,close kin (Summerland gene pool)
+Summit,Van,0,0.7308,unrelated founders
+Sumste,Van,0,0.7308,unrelated founders
+Lapins,Stella,0,0.6923,parent-offspring (Lapins = Van × Stella)
+New Star,Van,0,0.6923,close kin (Summerland gene pool)
+Stella,Sumste,1,0.6538,parent-offspring (documented); single-locus exception
+Stella,Summit,1,0.6154,unrelated founders (Mmn=1 background)
